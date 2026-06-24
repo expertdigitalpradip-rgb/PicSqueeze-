@@ -1,0 +1,6 @@
+{
+  "name": "PicSqueeze",
+  "description": "Secure, fast, and high-quality image compressor that runs entirely in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
